@@ -1,0 +1,30 @@
+{
+    "felines": {
+        "reid": {
+            "0": {
+                "name": "Cat Individuals",
+                "author": "Tzu-Yuan Lin",
+                "source": "Kaggle",
+                "url": "https://www.kaggle.com/datasets/timost1234/cat-individuals",
+                "license": "CC-BY-4.0",
+                "license_url": "https://creativecommons.org/licenses/by/4.0/",
+                "local_archive": "data/archives/felines/felines_v1.zip",
+                "downloaded_at": "2026-12-17"
+            }
+        }
+    },
+    "canines": {
+        "reid": {
+            "0": {
+                "name": "",
+                "author": "",
+                "source": "",
+                "url": "",
+                "license": "",
+                "license_url": "",
+                "local_archive": "",
+                "downloaded_at": ""
+            }
+        }
+    }
+}

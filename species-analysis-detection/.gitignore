@@ -1,0 +1,16 @@
+# Datos pesados
+species-analysis-detection/data/archives/
+species-analysis-detection/data/raw/
+species-analysis-detection/data/interim/
+species-analysis-detection/data/processed/
+*.zip
+*.tar*
+*.crdownload
+
+# Entornos / pesos / caché
+__pycache__/
+*.pyc
+.venv/
+runs/
+*.pt
+*.pth
