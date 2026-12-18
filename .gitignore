@@ -16,22 +16,11 @@ runs/
 weights/
 *.pt
 *.pth
-*.onnx
-*.tflite
-*.h5
-*.ckpt
-__pycache__/
-*.py[cod]
-*$py.class
+
 .venv/
 venv/
 env/
-.pytest_cache/
-.ruff_cache/
 
-.ipynb_checkpoints/
+
 .vscode/
 .idea/
-*.swp
-*.swo
-.DS_Store
